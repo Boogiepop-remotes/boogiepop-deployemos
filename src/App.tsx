@@ -16,7 +16,7 @@ export default function App() {
       <SEO />
       <div className="flex min-h-screen flex-col bg-background text-foreground">
         <SiteHeader brand={brand} />
-        <main className="flex-1">
+        <main className="flex-1 w-full lg:max-w-[80%] lg:mx-auto">
           <Routes>
             <Route path="/" element={<HomePage />} />
             <Route path="/articulo/:id" element={<ArticlePage />} />

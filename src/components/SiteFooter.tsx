@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 export function SiteFooter({ brand }: { brand: string }) {
   return (
     <footer className="mt-auto border-t border-border bg-background">
-      <div className="mx-auto max-w-6xl px-6 py-10">
+      <div className="mx-auto w-full px-6 py-10 lg:max-w-[80%]">
         <div className="flex flex-wrap items-start justify-between gap-8">
           <div>
             <span className="font-display text-xl text-foreground">{brand}</span>

@@ -1,4 +1,2 @@
-// Componente eliminado - no es necesario
-export function MercadoPagoCheckout() {
-  return null
-}
+// Archivo eliminado - no se usa
+export {}

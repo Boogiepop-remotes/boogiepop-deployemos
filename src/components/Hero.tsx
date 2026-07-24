@@ -27,7 +27,7 @@ export function Hero({ article }: { article: Article }) {
           <p className="mt-4 text-sm text-muted">Por {article.author}</p>
           <Link
             to={`/articulo/${article.id}`}
-            className="mt-6 inline-flex items-center gap-1 text-accent font-sans text-sm font-medium no-underline hover:underline"
+            className="ds-btn-accent mt-6 inline-block text-sm no-underline"
           >
             Leer artículo →
           </Link>

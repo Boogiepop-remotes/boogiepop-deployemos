@@ -5,7 +5,7 @@ export function ArticlePage() {
   const { id } = useParams()
   const article = articles.find((a) => a.id === id) || articles[0]
   return (
-    <article className="mx-auto max-w-3xl px-6 py-12">
+    <article className="w-full px-6 py-12">
       <p className="text-[0.7rem] font-semibold uppercase tracking-[0.12em] text-accent">
         {article.category}
       </p>

@@ -1,8 +1,6 @@
 import { Link } from 'react-router-dom'
 import type { Article } from '../data/articles'
 
-const dossierImg = 'https://images.unsplash.com/photo-1614732414444-096e5f1122d5?w=400&h=225&fit=crop&auto=format'
-
 export function DossierCard({ dossier }: { dossier: Article }) {
   return (
     <div className="bg-surface p-6 border border-border">
@@ -15,17 +13,8 @@ export function DossierCard({ dossier }: { dossier: Article }) {
       >
         Ver dossier →
       </Link>
-      <div className="mt-6 aspect-[16/9] bg-surface border border-border flex items-center justify-center overflow-hidden">
-        <img
-          src={dossierImg}
-          alt="Planeta y espacio"
-          className="w-full h-full object-cover"
-          loading="lazy"
-          onError={(e) => {
-            const target = e.target as HTMLImageElement
-            target.src = dossierImg
-          }}
-        />
+      <div className="mt-6 aspect-[16/9] bg-primary border border-border flex items-center justify-center overflow-hidden">
+        <span className="text-white font-display text-2xl tracking-widest opacity-60">DOSSIER</span>
       </div>
     </div>
   )

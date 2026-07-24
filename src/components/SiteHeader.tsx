@@ -16,7 +16,7 @@ const navItems = [
 export function SiteHeader({ brand }: { brand: string }) {
   return (
     <header className="border-b border-border bg-background">
-      <div className="mx-auto flex max-w-6xl items-end justify-between gap-4 px-6 py-5">
+      <div className="mx-auto flex w-full items-end justify-between gap-4 px-6 py-5 lg:max-w-[80%]">
         <div className="flex-shrink-0">
           <Link to="/" className="font-display text-2xl tracking-tight text-foreground no-underline">
             {brand}
@@ -38,15 +38,6 @@ export function SiteHeader({ brand }: { brand: string }) {
             </NavLink>
           ))}
         </nav>
-        <div className="flex items-center gap-3 flex-shrink-0">
-          <a
-            href="#newsletter"
-            className="ds-btn-primary text-xs whitespace-nowrap no-underline cursor-pointer inline-block"
-          >
-            Newsletter
-          </a>
-          <SearchIcon />
-        </div>
       </div>
     </header>
   )
