@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom'
+
 export function SiteFooter({ brand }: { brand: string }) {
   return (
     <footer className="mt-auto border-t border-border bg-background">
@@ -10,17 +12,16 @@ export function SiteFooter({ brand }: { brand: string }) {
           <div className="flex flex-wrap gap-8 text-sm text-muted">
             <div className="space-y-2">
               <p className="font-medium text-foreground">Secciones</p>
-              <p>La revista</p>
-              <p>Contacto</p>
-              <p>Staff</p>
-              <p>Archivo</p>
+              <Link to="/" className="block hover:text-accent no-underline">Inicio</Link>
+              <Link to="/autores" className="block hover:text-accent no-underline">Autores</Link>
+              <Link to="/entrevistas" className="block hover:text-accent no-underline">Entrevistas</Link>
             </div>
             <div className="space-y-2">
               <p className="font-medium text-foreground">Redes</p>
-              <a href="#" className="block text-muted hover:text-accent transition-colors no-underline">X</a>
-              <a href="#" className="block text-muted hover:text-accent transition-colors no-underline">LinkedIn</a>
-              <a href="#" className="block text-muted hover:text-accent transition-colors no-underline">Instagram</a>
-              <a href="#" className="block text-muted hover:text-accent transition-colors no-underline">YouTube</a>
+              <a href="https://x.com" className="block hover:text-accent no-underline">X</a>
+              <a href="https://linkedin.com" className="block hover:text-accent no-underline">LinkedIn</a>
+              <a href="https://instagram.com" className="block hover:text-accent no-underline">Instagram</a>
+              <a href="https://youtube.com" className="block hover:text-accent no-underline">YouTube</a>
             </div>
           </div>
         </div>

@@ -1,24 +1,30 @@
 import { articles } from '../data/articles'
 import { Hero } from '../components/Hero'
-import { FeaturedSection } from '../components/FeaturedSection'
-import { LatestArticles } from '../components/LatestArticles'
+import { ArticleCard } from '../components/ArticleCard'
+import { ListaArticulos } from '../components/ListaArticulos'
 import { DossierCard } from '../components/DossierCard'
 import { NewsletterBand } from '../components/NewsletterBand'
 
 export function HomePage() {
-  const [lead, ...rest] = articles
-  const featured = rest.slice(0, 3)
-  const latest = rest.slice(3)
-  const dossier = articles.find(a => a.category === 'Dossiers')
+  const heroArticle = articles[0]
+  const featured = articles.slice(1, 4)
+  const latest = articles.slice(4)
+  const dossier = articles.find((a) => a.category === 'Dossiers') || articles[5]
 
   return (
     <>
-      <Hero article={lead} />
-      <FeaturedSection articles={featured} />
-      <section className="mx-auto max-w-6xl px-6 pb-12">
-        <div className="grid gap-12 md:grid-cols-[1.5fr_1fr]">
-          <LatestArticles articles={rest} />
-          {dossier && <DossierCard dossier={dossier} />}
+      <Hero article={heroArticle} />
+      <section className="mx-auto max-w-6xl px-6 py-14">
+        <div className="grid gap-8 md:grid-cols-3">
+          {featured.map((article) => (
+            <ArticleCard key={article.id} article={article} />
+          ))}
+        </div>
+      </section>
+      <section className="mx-auto max-w-6xl px-6 pb-14">
+        <div className="grid gap-10 md:grid-cols-[1fr_1fr]">
+          <ListaArticulos articles={latest} />
+          <DossierCard dossier={dossier} />
         </div>
       </section>
       <NewsletterBand />
